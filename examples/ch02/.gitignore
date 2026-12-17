@@ -1,0 +1,4 @@
+# The virtual environment is rebuilt from requirements.txt; it is never committed.
+.venv/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,42 @@
+# Kestrel Ridge expense application (fictional), v1.7: when a version tag such as
+# v1.7.1 is pushed, check the tagged commit again and build its image once. Staging
+# and then production run that same image; IT deploys it (RUNBOOK.md).
+name: release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write # push the image to the repository's container registry
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.12"
+      - name: The tag must match the version in the code
+        run: grep -q "^VERSION = \"${GITHUB_REF_NAME#v}\"$" expense_app/web_app.py
+      - name: Check the tagged commit
+        run: |
+          uv venv
+          uv pip install -r requirements.txt
+          uv pip install -r requirements-dev.txt
+          .venv/bin/ruff check .
+          .venv/bin/python -m pytest -q
+      - name: Build and push the image
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}:${GITHUB_REF_NAME#v}"
+          docker build --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --tag "$image" .
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "$image"

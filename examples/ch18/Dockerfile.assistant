@@ -1,0 +1,11 @@
+# A constructed teaching example (Chapter 18): a Dockerfile of the kind an assistant
+# writes when asked to "containerize this app". Not used: see the chapter's review.
+FROM python:slim
+WORKDIR /app
+COPY . .
+RUN pip install waitress
+ENV EXPENSE_DB=expenses.db EXPENSE_POLICY=policies \
+    BANK_RATES_URL=https://rates.example BANK_RATES_API_KEY=paste-your-key-here \
+    EXPENSE_PUBLIC_URL=http://localhost:8080
+EXPOSE 8080
+CMD python -m expense_app.serve

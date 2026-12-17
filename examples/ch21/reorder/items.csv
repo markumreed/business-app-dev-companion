@@ -1,0 +1,11 @@
+item_id,clinic,name,pack_size,pack_cost,controlled
+MB-01,Millbrook,Rabies vaccine (1-dose vial),10,85.00,no
+MB-02,Millbrook,Gauze roll (4 in),12,18.00,no
+MB-03,Millbrook,Buprenorphine injection (1 mL),5,120.00,yes
+MB-04,Millbrook,Exam gloves (box of 100),10,62.00,no
+CL-01,Cedar Lane,Rabies vaccine (1-dose vial),10,85.00,no
+CL-02,Cedar Lane,Suture kit,6,54.00,no
+CL-03,Cedar Lane,Feline vaccine (FVRCP),25,210.00,no
+FH-01,Fox Hollow,Rabies vaccine (1-dose vial),10,85.00,no
+FH-02,Fox Hollow,Ketamine (10 mL vial),1,48.00,yes
+FH-03,Fox Hollow,Exam gloves (box of 100),10,62.00,no

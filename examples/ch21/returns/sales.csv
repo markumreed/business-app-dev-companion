@@ -1,0 +1,8 @@
+sale_id,channel,purchased,delivered,sku,price_paid,payment
+S-2041,store,2027-03-03,,PH-1002,89.00,card
+S-2042,online,2027-02-20,2027-03-01,PH-1001,329.00,card
+S-2043,store,2027-02-14,,PH-1004,49.99,cash
+S-2044,store,2027-03-01,,PH-1005,119.00,gift card
+S-2045,online,2027-03-02,,PH-1003,249.00,card
+S-2046,store,2026-06-10,,PH-1007,39.90,card
+S-2047,store,2027-03-04,,PH-1007,39.90,card

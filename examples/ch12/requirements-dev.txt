@@ -1,0 +1,10 @@
+# The tools that check the expense application, pinned with their dependencies.
+# The application itself needs only Python 3.12's standard library.
+actionlint-py==1.7.12.25
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0
+pytest==9.2.0
+PyYAML==6.0.5
+ruff==0.17.7

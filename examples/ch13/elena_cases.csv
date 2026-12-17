@@ -1,0 +1,11 @@
+case,rule,employee,expense_date,category,amount,tax,tip,currency,attendees,submitted,note,elena_expects
+E-01,7.2,E-114,2027-04-20,lodging,500.00,0.00,0.00,USD,1,2027-05-06,,500.00 USD; approval E-103; receipt
+E-02,7.2,E-114,2027-04-20,supplies,499.99,0.00,0.00,USD,1,2027-05-06,,499.99 USD; no approval; receipt
+E-03,7.3,E-114,2027-04-20,meals,75.00,0.00,0.00,USD,1,2027-05-06,,75.00 USD; no approval; no receipt
+E-04,7.7,E-114,2027-04-14,ground_transport,100.00,0.00,0.00,CAD,1,2027-05-06,,71.37 USD; no approval; no receipt
+E-05,7.4,E-114,2027-04-20,meals,150.00,0.00,0.00,USD,1,2027-05-06,one diner,flag: $90.00 over the meal limit
+E-06,7.4,E-114,2027-04-21,meals,110.00,0.00,0.00,USD,2,2027-05-06,two diners,110.00 USD; no approval; receipt
+E-07,7.5,E-114,2027-04-22,client_entertainment,180.00,0.00,0.00,USD,2,2027-05-06,includes wine,flag: alcohol needs advance approval
+E-08,7.6,E-114,2027-02-01,lodging,120.00,0.00,0.00,USD,1,2027-04-02,day 60,120.00 USD; no approval; receipt
+E-09,7.6,E-114,2027-02-01,lodging,120.00,0.00,0.00,USD,1,2027-04-03,day 61,flag: submitted late
+E-10,A10,E-102,2027-04-20,lodging,600.00,0.00,0.00,USD,1,2027-05-06,director before July 1,refused: no approver on record for E-102

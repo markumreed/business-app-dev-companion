@@ -1,0 +1,9 @@
+card_ref,employee_id,date,category,charged,gratuity,currency,description
+C-60415,E-122,2027-05-11,lodging,472.50,0.00,EUR,"Hotel, Munich, trade fair, two nights"
+C-60416,E-116,2027-05-11,meals,54.60,9.10,USD,"Dinner, Portland store opening"
+C-60417,E-124,2027-05-12,ground_transport,31.50,0.00,USD,"Taxi, client site"
+C-60418,E-125,2027-05-11,client_entertainment,214.80,34.80,USD,"Lunch, outfitter partner"
+C-60419,E-126,2027-05-12,meals,19.40,2.40,USD,"Breakfast, store visit"
+C-60420,E-122,2027-05-11,meals,38.50,3.50,EUR,"Dinner, Munich trade fair"
+C-60421,E-127,2027-05-10,supplies,486.00,0.00,USD,"Fitting-room mirrors"
+C-60422,E-128,2027-05-12,client_entertainment,492.00,60.00,USD,"Dinner, ski club board"

@@ -1,0 +1,16 @@
+{
+  "policy": "EP-7",
+  "version": "EP-7 rev. 2027-04-30",
+  "effective": "2027-07-01",
+  "owner": "Renée Okafor, Controller",
+  "change_request": "CR-12",
+  "approval_limit": "500.00",
+  "director_approval_limit": "750.00",
+  "approval_at_any_amount": [
+    "client_entertainment"
+  ],
+  "director_approver": "E-101",
+  "receipt_limit": "75.00",
+  "meal_limit_per_person": "60.00",
+  "submission_window_days": 60
+}

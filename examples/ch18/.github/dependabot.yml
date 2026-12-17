@@ -1,0 +1,15 @@
+# Kestrel Ridge expense application (fictional): each week, Dependabot opens a pull
+# request for any newer release of a pinned checking tool or workflow action. With
+# security updates turned on in the repository's settings, it also opens one as soon
+# as a pinned version has a known vulnerability. Every such pull request runs
+# checks.yml and is reviewed like any other change.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/" # requirements-dev.txt
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/" # .github/workflows/
+    schedule:
+      interval: "weekly"

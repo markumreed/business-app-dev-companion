@@ -1,0 +1,201 @@
+expense_id,employee_id,expense_date,category,amount,tax,tip,currency,description,receipt_attached,attendees,submitted_date
+X-1001,E-121,2027-01-05,lodging,424.12,25.45,0.00,USD,"Hotel, store opening",true,1,2027-01-11
+X-1002,E-130,2027-02-09,meals,40.48,2.83,7.29,USD,"Breakfast, early flight",true,1,2027-02-12
+X-1003,E-116,2027-02-02,meals,32.89,3.12,6.58,USD,Lunch between store visits,false,1,2027-02-10
+X-1004,E-121,2027-02-20,meals,43.24,3.03,7.78,USD,Dinner while traveling,false,1,2027-02-27
+X-1005,E-119,2027-01-06,supplies,35.26,2.82,0.00,USD,Sample shipping boxes,false,1,2027-03-06
+X-1006,E-113,2027-01-06,meals,19.34,1.35,3.48,USD,"Breakfast, early flight",false,1,2027-03-07
+X-1007,E-126,2027-01-06,ground_transport,43.30,0.00,0.00,USD,Taxi from airport,true,1,2027-03-08
+X-1008,E-128,2027-01-15,airfare,512.26,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-01-26
+X-1009,E-121,2027-03-25,meals,22.62,1.36,3.39,USD,"Breakfast, early flight",true,1,2027-04-07
+X-1010,E-123,2027-01-30,ground_transport,46.88,0.00,0.00,USD,Rental car fuel,true,1,2027-02-19
+X-1011,E-122,2027-01-31,lodging,290.29,20.32,0.00,USD,"Hotel, store opening",true,1,2027-02-26
+X-1012,E-119,2027-01-21,lodging,445.20,42.29,0.00,USD,"Hotel, customer visits",false,1,2027-02-04
+X-1013,E-124,2027-03-12,meals,41.16,2.88,8.23,USD,"Breakfast, early flight",false,1,2027-04-05
+X-1014,E-115,2027-01-25,lodging,210.92,16.87,0.00,USD,"Hotel, regional trade show",true,1,2027-02-06
+X-1015,E-120,2027-02-05,supplies,78.58,7.47,0.00,USD,Display materials,true,1,2027-02-09
+X-1016,E-112,2027-03-04,meals,45.74,2.74,6.86,USD,Dinner while traveling,true,1,2027-03-26
+X-1017,E-119,2027-03-18,supplies,499.99,0.00,0.00,USD,Display materials,true,1,2027-04-05
+X-1018,E-129,2027-03-12,client_entertainment,244.77,14.69,36.72,USD,Dinner with outdoor-program buyers,true,5,2027-04-01
+X-1019,E-115,2027-02-21,lodging,337.68,32.08,0.00,USD,"Hotel, customer visits",true,1,2027-03-08
+X-1020,E-116,2027-01-29,supplies,179.91,14.39,0.00,USD,Display materials,true,1,2027-02-05
+X-1021,E-117,2027-02-15,ground_transport,14.94,0.00,0.00,USD,Rental car fuel,false,1,2027-03-13
+X-1022,E-113,2027-03-08,ground_transport,19.54,0.00,0.00,USD,Parking at customer site,false,1,2027-03-10
+X-1023,E-125,2027-01-25,supplies,163.76,11.46,0.00,USD,Printed catalogs,true,1,2027-02-13
+X-1024,E-118,2027-01-12,airfare,519.29,0.00,0.00,CAD,"Flight, customer visit",true,1,2027-02-09
+X-1025,E-117,2027-01-10,lodging,311.25,29.57,0.00,USD,"Hotel, store opening",true,1,2027-01-29
+X-1026,E-124,2027-01-09,lodging,173.88,13.91,0.00,USD,"Hotel, store opening",true,1,2027-01-23
+X-1027,E-116,2027-01-21,airfare,373.09,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-02-18
+X-1028,E-115,2027-03-12,lodging,456.80,27.41,0.00,USD,"Hotel, customer visits",true,1,2027-03-24
+X-1029,E-116,2027-02-14,ground_transport,25.35,0.00,0.00,USD,Parking at customer site,false,1,2027-02-26
+X-1030,E-125,2027-03-03,lodging,347.54,27.80,0.00,CAD,"Hotel, customer visits",true,1,2027-03-27
+X-1031,E-125,2027-03-21,lodging,448.43,31.39,0.00,USD,"Hotel, regional trade show",true,1,2027-03-30
+X-1032,E-114,2027-03-20,ground_transport,36.65,0.00,0.00,USD,Taxi from airport,true,1,2027-03-24
+X-1033,E-117,2027-03-11,meals,48.48,2.91,9.70,USD,Lunch between store visits,false,1,2027-03-12
+X-1034,E-130,2027-02-11,supplies,187.29,13.11,0.00,USD,Sample shipping boxes,true,1,2027-03-09
+X-1035,E-113,2027-02-21,supplies,115.18,9.21,0.00,USD,Printed catalogs,true,1,2027-03-05
+X-1036,E-126,2027-01-20,meals,44.09,3.53,6.61,USD,"Breakfast, early flight",true,1,2027-02-01
+X-1037,E-124,2027-03-09,airfare,181.76,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-03-13
+X-1038,E-126,2027-02-04,meals,23.06,1.61,4.61,USD,Dinner while traveling,false,1,2027-03-02
+X-1039,E-111,2027-03-09,lodging,136.80,13.00,0.00,USD,"Hotel, customer visits",true,1,2027-04-01
+X-1040,E-122,2027-03-01,ground_transport,75.73,0.00,0.00,CAD,Rental car fuel,true,1,2027-03-18
+X-1041,E-111,2027-01-18,lodging,233.30,22.16,0.00,USD,"Hotel, store opening",true,1,2027-02-10
+X-1042,E-117,2027-03-12,lodging,462.13,37.87,0.00,USD,"Hotel, customer visits",true,1,2027-03-28
+X-1043,E-121,2027-02-13,ground_transport,39.97,0.00,0.00,CAD,Parking at customer site,true,1,2027-02-19
+X-1044,E-117,2027-02-24,airfare,523.77,0.00,0.00,USD,Flight to regional sales meeting,false,1,2027-03-15
+X-1045,E-130,2027-03-10,meals,52.10,4.95,7.82,USD,Lunch between store visits,false,1,2027-03-30
+X-1046,E-129,2027-02-22,lodging,139.59,8.38,0.00,USD,"Hotel, customer visits",false,1,2027-03-05
+X-1047,E-125,2027-02-03,lodging,297.51,20.83,0.00,USD,"Hotel, customer visits",true,1,2027-02-15
+X-1048,E-124,2027-01-06,lodging,333.55,26.68,0.00,USD,"Hotel, regional trade show",true,1,2027-01-16
+X-1049,E-121,2027-02-27,meals,47.13,3.30,9.43,USD,"Breakfast, early flight",true,1,2027-03-15
+X-1050,E-115,2027-03-02,ground_transport,60.72,0.00,0.00,USD,Taxi from airport,true,1,2027-03-12
+X-1051,E-120,2027-01-04,lodging,348.85,24.42,0.00,USD,"Hotel, customer visits",true,1,2027-01-27
+X-1052,E-114,2027-02-20,ground_transport,29.05,0.00,0.00,USD,Taxi from airport,true,1,2027-03-15
+X-1053,E-123,2027-02-27,ground_transport,20.43,0.00,0.00,USD,Rental car fuel,false,1,2027-03-17
+X-1054,E-112,2027-02-23,airfare,500.50,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-03-11
+X-1055,E-129,2027-02-05,meals,50.38,4.03,9.07,CAD,"Breakfast, early flight",false,1,2027-02-11
+X-1056,E-124,2027-01-13,lodging,333.97,31.73,0.00,USD,"Hotel, store opening",true,1,2027-01-29
+X-1057,E-111,2027-02-14,supplies,91.63,5.50,0.00,USD,Display materials,true,1,2027-02-20
+X-1058,E-124,2027-01-08,client_entertainment,552.39,38.67,110.48,USD,Lunch with school district buyer,true,2,2027-01-19
+X-1059,E-126,2027-02-17,lodging,466.05,27.96,0.00,USD,"Hotel, regional trade show",true,1,2027-02-25
+X-1060,E-121,2027-02-07,ground_transport,63.49,0.00,0.00,USD,Parking at customer site,false,1,2027-02-21
+X-1061,E-118,2027-02-04,lodging,245.93,14.76,0.00,USD,"Hotel, store opening",true,1,2027-02-28
+X-1062,E-116,2027-01-20,supplies,89.23,7.14,0.00,USD,Display materials,true,1,2027-01-22
+X-1063,E-121,2027-03-05,airfare,500.01,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-03-22
+X-1064,E-126,2027-01-11,ground_transport,32.85,0.00,0.00,USD,Parking at customer site,true,1,2027-01-31
+X-1065,E-119,2027-03-14,meals,43.19,4.10,8.64,USD,Lunch between store visits,false,1,2027-04-04
+X-1066,E-127,2027-02-06,lodging,433.98,30.38,0.00,USD,"Hotel, store opening",true,1,2027-03-04
+X-1067,E-115,2027-01-05,supplies,254.99,15.30,0.00,USD,Sample shipping boxes,true,1,2027-01-29
+X-1068,E-112,2027-02-25,ground_transport,55.21,0.00,0.00,USD,Rental car fuel,false,1,2027-03-14
+X-1069,E-119,2027-01-13,supplies,244.96,23.27,0.00,USD,Sample shipping boxes,true,1,2027-02-06
+X-1070,E-118,2027-03-20,ground_transport,63.35,0.00,0.00,USD,Parking at customer site,false,1,2027-04-03
+X-1071,E-122,2027-02-06,airfare,276.92,0.00,0.00,USD,"Flight, customer visit",true,1,2027-02-17
+X-1072,E-122,2027-02-25,meals,21.47,1.50,4.29,USD,Lunch between store visits,false,1,2027-03-21
+X-1073,E-123,2027-01-30,airfare,284.48,0.00,0.00,USD,"Flight, customer visit",true,1,2027-02-24
+X-1074,E-117,2027-02-23,lodging,378.68,22.72,0.00,USD,"Hotel, store opening",true,1,2027-03-23
+X-1075,E-116,2027-02-03,meals,16.90,1.01,3.38,CAD,"Breakfast, early flight",false,1,2027-02-16
+X-1076,E-120,2027-03-24,meals,37.00,3.52,6.66,USD,Lunch between store visits,true,1,2027-04-06
+X-1077,E-116,2027-02-08,meals,25.11,1.76,4.52,USD,"Breakfast, early flight",false,1,2027-02-10
+X-1078,E-127,2027-02-11,client_entertainment,130.08,7.80,26.02,USD,Lunch with school district buyer,true,5,2027-03-01
+X-1079,E-123,2027-03-03,meals,55.84,4.47,10.05,USD,Dinner while traveling,false,1,2027-03-29
+X-1080,E-117,2027-02-18,client_entertainment,566.84,39.68,85.03,USD,Lunch with school district buyer,true,2,2027-03-12
+X-1081,E-130,2027-03-12,client_entertainment,229.88,13.79,41.38,USD,Dinner with outdoor-program buyers,true,2,2027-03-27
+X-1082,E-118,2027-03-13,lodging,143.07,10.01,0.00,USD,"Hotel, regional trade show",true,1,2027-03-23
+X-1083,E-125,2027-02-19,client_entertainment,101.48,7.10,18.27,USD,Lunch with school district buyer,false,4,2027-03-05
+X-1084,E-116,2027-03-02,meals,27.71,2.63,4.99,USD,Lunch between store visits,false,1,2027-03-15
+X-1085,E-123,2027-02-09,meals,18.11,1.45,3.26,USD,Lunch between store visits,true,1,2027-02-28
+X-1086,E-127,2027-02-10,supplies,109.06,7.63,0.00,USD,Printed catalogs,false,1,2027-02-27
+X-1087,E-115,2027-01-28,lodging,135.74,12.90,0.00,USD,"Hotel, regional trade show",true,1,2027-02-15
+X-1088,E-130,2027-01-04,ground_transport,75.00,0.00,0.00,USD,Taxi from airport,true,1,2027-01-19
+X-1089,E-122,2027-02-19,meals,47.79,4.54,8.60,USD,Lunch between store visits,true,1,2027-03-06
+X-1090,E-111,2027-01-31,airfare,632.07,0.00,0.00,USD,"Flight, customer visit",true,1,2027-02-21
+X-1091,E-127,2027-03-03,meals,45.37,3.18,8.17,USD,Dinner while traveling,false,1,2027-03-29
+X-1092,E-121,2027-01-27,ground_transport,71.69,0.00,0.00,USD,Parking at customer site,false,1,2027-02-05
+X-1093,E-119,2027-02-26,client_entertainment,345.19,24.16,51.78,USD,Lunch with school district buyer,true,4,2027-03-17
+X-1094,E-116,2027-01-31,meals,23.96,2.28,3.59,USD,Dinner while traveling,true,1,2027-02-19
+X-1095,E-126,2027-01-05,meals,42.27,4.02,6.34,USD,Dinner while traveling,false,1,2027-01-06
+X-1096,E-121,2027-02-13,supplies,150.45,9.03,0.00,USD,Printed catalogs,true,1,2027-03-10
+X-1097,E-122,2027-02-21,ground_transport,81.87,0.00,0.00,USD,Taxi from airport,true,1,2027-03-19
+X-1098,E-122,2027-03-02,lodging,373.08,29.85,0.00,USD,"Hotel, regional trade show",true,1,2027-03-11
+X-1099,E-113,2027-01-24,meals,36.62,3.48,6.59,CAD,Lunch between store visits,true,1,2027-02-20
+X-1100,E-125,2027-01-24,lodging,377.64,26.43,0.00,USD,"Hotel, regional trade show",true,1,2027-02-09
+X-1101,E-124,2027-03-16,supplies,75.01,0.00,0.00,USD,Display materials,true,1,2027-04-11
+X-1102,E-127,2027-02-09,lodging,345.40,20.72,0.00,EUR,"Hotel, store opening",true,1,2027-02-21
+X-1103,E-126,2027-02-27,ground_transport,82.24,0.00,0.00,USD,Rental car fuel,true,1,2027-03-07
+X-1104,E-116,2027-02-04,meals,47.19,4.48,9.44,USD,"Breakfast, early flight",false,1,2027-02-22
+X-1105,E-116,2027-02-24,meals,40.65,2.44,8.13,USD,Dinner while traveling,false,1,2027-03-18
+X-1106,E-118,2027-02-28,meals,25.93,2.46,5.19,USD,Lunch between store visits,false,1,2027-03-11
+X-1107,E-119,2027-02-15,lodging,333.27,26.66,0.00,USD,"Hotel, customer visits",true,1,2027-03-01
+X-1108,E-124,2027-02-27,meals,51.89,3.63,10.38,USD,"Breakfast, early flight",true,1,2027-03-21
+X-1109,E-111,2027-01-05,meals,38.69,3.68,7.74,USD,Dinner while traveling,true,1,2027-01-15
+X-1110,E-114,2027-01-24,supplies,59.40,4.16,0.00,USD,Display materials,true,1,2027-01-25
+X-1111,E-116,2027-02-09,supplies,185.66,11.14,0.00,USD,Printed catalogs,true,1,2027-02-14
+X-1112,E-112,2027-02-21,lodging,145.01,8.70,0.00,USD,"Hotel, customer visits",true,1,2027-03-18
+X-1113,E-120,2027-02-14,meals,35.12,2.81,5.27,USD,Lunch between store visits,false,1,2027-03-08
+X-1114,E-127,2027-03-22,meals,52.97,4.24,7.95,USD,"Breakfast, early flight",true,1,2027-04-15
+X-1115,E-122,2027-02-27,airfare,502.24,0.00,0.00,USD,"Flight, customer visit",true,1,2027-03-21
+X-1116,E-122,2027-03-25,supplies,239.35,19.15,0.00,USD,Display materials,true,1,2027-03-29
+X-1117,E-130,2027-03-13,meals,53.34,5.07,10.67,USD,Dinner while traveling,true,1,2027-04-05
+X-1118,E-122,2027-03-14,lodging,283.75,17.02,0.00,USD,"Hotel, store opening",true,1,2027-03-24
+X-1119,E-119,2027-02-16,meals,38.14,2.67,6.87,CAD,Dinner while traveling,false,1,2027-03-04
+X-1120,E-130,2027-02-21,airfare,570.43,0.00,0.00,USD,"Flight, customer visit",true,1,2027-03-13
+X-1121,E-117,2027-02-24,meals,32.37,2.59,5.83,USD,Lunch between store visits,true,1,2027-02-25
+X-1122,E-111,2027-01-25,lodging,264.43,21.15,0.00,USD,"Hotel, regional trade show",true,1,2027-01-26
+X-1123,E-123,2027-02-24,ground_transport,41.34,0.00,0.00,USD,Taxi from airport,true,1,2027-02-27
+X-1124,E-128,2027-03-23,meals,40.14,3.21,6.02,USD,Dinner while traveling,false,1,2027-03-24
+X-1125,E-118,2027-01-29,meals,12.34,1.17,2.22,EUR,Dinner while traveling,true,1,2027-02-19
+X-1126,E-119,2027-03-08,lodging,422.83,29.60,0.00,USD,"Hotel, store opening",true,1,2027-03-21
+X-1127,E-126,2027-03-05,meals,46.94,3.29,7.04,USD,Lunch between store visits,false,1,2027-03-19
+X-1128,E-117,2027-03-12,supplies,79.06,7.51,0.00,USD,Sample shipping boxes,true,1,2027-04-08
+X-1129,E-125,2027-01-06,meals,14.40,1.37,2.88,USD,Dinner while traveling,false,1,2027-02-02
+X-1130,E-123,2027-01-20,lodging,209.65,19.92,0.00,USD,"Hotel, customer visits",true,1,2027-02-09
+X-1131,E-120,2027-01-31,ground_transport,11.96,0.00,0.00,USD,Parking at customer site,false,1,2027-02-04
+X-1132,E-125,2027-01-16,meals,14.59,1.17,2.19,USD,"Breakfast, early flight",true,1,2027-02-11
+X-1133,E-114,2027-02-26,client_entertainment,359.57,34.16,53.94,USD,Dinner with outdoor-program buyers,true,3,2027-03-01
+X-1134,E-121,2027-01-20,supplies,72.03,5.76,0.00,USD,Display materials,true,1,2027-02-15
+X-1135,E-111,2027-03-22,lodging,272.91,16.37,0.00,USD,"Hotel, customer visits",true,1,2027-04-19
+X-1136,E-128,2027-02-21,meals,54.15,3.25,8.12,USD,Dinner while traveling,true,1,2027-03-20
+X-1137,E-121,2027-01-04,meals,54.59,3.82,8.19,USD,"Breakfast, early flight",false,1,2027-01-13
+X-1138,E-114,2027-01-04,ground_transport,35.85,0.00,0.00,USD,Parking at customer site,false,1,2027-01-27
+X-1139,E-128,2027-03-06,supplies,113.87,9.11,0.00,USD,Display materials,true,1,2027-03-19
+X-1140,E-124,2027-02-28,lodging,291.67,17.50,0.00,USD,"Hotel, customer visits",true,1,2027-03-16
+X-1141,E-124,2027-02-07,meals,17.51,1.05,2.63,USD,Dinner while traveling,true,1,2027-02-16
+X-1142,E-129,2027-01-18,supplies,216.95,13.02,0.00,USD,Printed catalogs,true,1,2027-01-23
+X-1143,E-130,2027-03-23,meals,45.15,4.29,9.03,USD,Lunch between store visits,false,1,2027-04-15
+X-1144,E-122,2027-02-04,airfare,568.37,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-02-11
+X-1145,E-121,2027-03-12,meals,46.52,3.72,9.30,USD,Lunch between store visits,false,1,2027-03-23
+X-1146,E-122,2027-02-07,ground_transport,21.69,0.00,0.00,USD,Parking at customer site,true,1,2027-02-23
+X-1147,E-129,2027-01-15,meals,13.70,1.30,2.06,USD,Lunch between store visits,true,1,2027-01-19
+X-1148,E-128,2027-02-20,meals,57.40,4.59,8.61,USD,Lunch between store visits,false,1,2027-03-08
+X-1149,E-121,2027-03-11,airfare,466.17,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-03-20
+X-1150,E-129,2027-03-20,ground_transport,51.24,0.00,0.00,USD,Rental car fuel,false,1,2027-03-23
+X-1151,E-114,2027-01-14,meals,32.72,1.96,4.91,USD,"Breakfast, early flight",false,1,2027-01-20
+X-1152,E-129,2027-02-08,meals,45.82,2.75,8.25,USD,"Breakfast, early flight",false,1,2027-02-12
+X-1153,E-114,2027-02-10,ground_transport,74.16,0.00,0.00,USD,Rental car fuel,false,1,2027-02-20
+X-1154,E-127,2027-03-15,ground_transport,73.00,0.00,0.00,USD,Taxi from airport,false,1,2027-04-07
+X-1155,E-127,2027-02-14,supplies,69.41,4.86,0.00,USD,Sample shipping boxes,false,1,2027-03-05
+X-1156,E-124,2027-02-14,supplies,86.63,8.23,0.00,USD,Printed catalogs,true,1,2027-02-25
+X-1157,E-115,2027-01-06,client_entertainment,145.04,8.70,21.76,USD,Dinner with outdoor-program buyers,false,3,2027-01-28
+X-1158,E-128,2027-01-07,airfare,214.97,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-01-26
+X-1159,E-125,2027-01-29,supplies,177.23,10.63,0.00,USD,Sample shipping boxes,true,1,2027-02-16
+X-1160,E-124,2027-01-11,airfare,565.00,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-01-14
+X-1161,E-115,2027-02-01,meals,23.58,1.89,3.54,USD,"Breakfast, early flight",false,1,2027-02-08
+X-1162,E-125,2027-02-23,meals,16.88,1.60,3.38,USD,Dinner while traveling,false,1,2027-03-02
+X-1163,E-114,2027-01-18,lodging,387.93,23.28,0.00,USD,"Hotel, customer visits",true,1,2027-02-09
+X-1164,E-117,2027-02-20,lodging,427.11,25.63,0.00,USD,"Hotel, store opening",true,1,2027-03-20
+X-1165,E-125,2027-02-28,meals,26.06,2.08,4.69,USD,Dinner while traveling,false,1,2027-03-18
+X-1166,E-117,2027-01-29,airfare,298.09,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-02-05
+X-1167,E-111,2027-02-08,airfare,336.50,0.00,0.00,USD,"Flight, customer visit",true,1,2027-03-01
+X-1168,E-111,2027-03-22,meals,56.08,3.93,10.09,EUR,Lunch between store visits,false,1,2027-03-23
+X-1169,E-126,2027-03-21,ground_transport,13.29,0.00,0.00,USD,Parking at customer site,false,1,2027-03-26
+X-1170,E-114,2027-03-16,meals,25.21,2.39,4.54,USD,Lunch between store visits,false,1,2027-04-11
+X-1171,E-126,2027-03-23,client_entertainment,526.57,42.13,94.78,USD,Dinner with outdoor-program buyers,true,3,2027-03-28
+X-1172,E-125,2027-02-19,meals,22.53,1.35,4.51,USD,Lunch between store visits,true,1,2027-03-19
+X-1173,E-122,2027-03-13,airfare,347.22,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-03-24
+X-1174,E-121,2027-02-04,meals,48.95,2.94,9.79,USD,Lunch between store visits,true,1,2027-02-14
+X-1175,E-119,2027-01-10,lodging,238.08,19.05,0.00,USD,"Hotel, store opening",true,1,2027-01-28
+X-1176,E-116,2027-02-04,lodging,304.52,28.93,0.00,USD,"Hotel, regional trade show",true,1,2027-02-18
+X-1177,E-125,2027-01-21,meals,16.19,1.30,2.43,USD,Dinner while traveling,false,1,2027-02-13
+X-1178,E-129,2027-01-07,meals,54.42,3.81,9.80,USD,Lunch between store visits,true,1,2027-01-19
+X-1179,E-114,2027-01-15,meals,12.62,0.76,1.89,USD,Lunch between store visits,true,1,2027-02-11
+X-1180,E-111,2027-01-22,meals,48.94,2.94,8.81,USD,"Breakfast, early flight",true,1,2027-02-12
+X-1181,E-119,2027-02-13,ground_transport,51.11,0.00,0.00,USD,Rental car fuel,true,1,2027-03-07
+X-1182,E-116,2027-01-21,meals,30.82,2.47,5.55,USD,Lunch between store visits,false,1,2027-02-01
+X-1183,E-119,2027-02-03,supplies,95.47,7.64,0.00,CAD,Display materials,true,1,2027-02-06
+X-1184,E-129,2027-03-14,meals,32.10,2.57,6.42,USD,Lunch between store visits,true,1,2027-03-16
+X-1185,E-115,2027-02-24,meals,41.86,3.35,8.37,USD,Lunch between store visits,false,1,2027-03-19
+X-1186,E-122,2027-03-21,lodging,174.06,12.18,0.00,USD,"Hotel, customer visits",true,1,2027-04-15
+X-1187,E-111,2027-03-10,client_entertainment,176.50,10.59,26.48,USD,Lunch with school district buyer,true,3,2027-03-11
+X-1188,E-128,2027-01-30,lodging,358.72,25.11,0.00,USD,"Hotel, customer visits",true,1,2027-02-19
+X-1189,E-128,2027-01-24,meals,28.56,2.71,5.71,USD,Dinner while traveling,false,1,2027-01-30
+X-1190,E-130,2027-02-05,ground_transport,16.06,0.00,0.00,USD,Taxi from airport,true,1,2027-02-11
+X-1191,E-119,2027-01-25,client_entertainment,131.92,7.92,23.75,USD,Dinner with outdoor-program buyers,true,5,2027-02-03
+X-1192,E-116,2027-01-30,ground_transport,64.13,0.00,0.00,USD,Parking at customer site,false,1,2027-02-11
+X-1193,E-113,2027-01-26,lodging,453.67,43.10,0.00,USD,"Hotel, customer visits",true,1,2027-02-16
+X-1194,E-130,2027-02-08,meals,22.29,2.12,3.34,USD,Dinner while traveling,false,1,2027-02-25
+X-1195,E-113,2027-03-09,supplies,55.11,4.41,0.00,USD,Sample shipping boxes,true,1,2027-03-26
+X-1196,E-129,2027-01-15,meals,18.87,1.51,2.83,USD,Lunch between store visits,true,1,2027-02-06
+X-1197,E-117,2027-02-28,supplies,198.44,13.89,0.00,CAD,Sample shipping boxes,true,1,2027-03-28
+X-1198,E-127,2027-01-15,lodging,429.56,30.07,0.00,USD,"Hotel, regional trade show",true,1,2027-02-04
+X-1199,E-118,2027-02-25,meals,18.85,1.51,3.77,USD,"Breakfast, early flight",false,1,2027-03-02
+X-1200,E-118,2027-02-05,meals,17.21,1.63,3.44,USD,"Breakfast, early flight",false,1,2027-02-11

@@ -1,0 +1,15 @@
+expense_id,employee_id,expense_date,category,amount,tax,tip,currency,description,receipt_attached,attendees,submitted_date
+X-0901,E-121,2027-02-02,lodging,189.00,15.12,0.00,USD,"Hotel, customer visits",true,1,2027-02-09
+X-0902,E-121,2027-02-03,client_entertainment,"$1,250.00",0.00,0.00,USD,Buyer dinner,true,4,2027-02-09
+X-0903,E-117,3/4/2027,supplies,64.20,4.49,0.00,USD,Display materials,false,1,2027-03-10
+X-0904,,2027-02-11,ground_transport,38.50,0.00,0.00,USD,Taxi from airport,false,1,2027-02-14
+X-0905,E-119,2027-02-12,meals,-42.10,0.00,0.00,USD,Refund of duplicate charge,false,1,2027-02-15
+X-0906,E-115,2027-02-15,airfare,412.80,0.00,0.00,USD,Flight to regional sales meeting,true,1,2027-02-20
+X-0906,E-115,2027-02-16,ground_transport,27.00,0.00,0.00,USD,Parking at customer site,false,1,2027-02-20
+X-0907,E-122,2027-02-17,lodging,233.00,20.97,0.00,USD,"Hotel, regional trade show",true,1,2027-02-24
+X-0908,E-122,2027-02-17,lodging,233.00,20.97,0.00,USD,"Hotel, regional trade show",true,1,2027-02-24
+X-0909,E-118,2027-02-18,Meals ,31.75,2.22,6.35,USD,Dinner while traveling,false,1,2027-02-22
+X-0910,E-999,2027-02-19,supplies,88.00,6.16,0.00,USD,Printed catalogs,true,1,2027-02-25
+X-0911,E-120,2027-02-22,meals,27.40,1.92,5.00,usd,Lunch between store visits,false,1,2027-02-26
+X-0912,E-116,2027-02-23,supplies,19.999,0.00,0.00,USD,Sample shipping boxes,false,1,2027-02-26
+X-0913,E-113,2027-02-24,ground_transport,52.00,0.00,0.00,USD,Rental car fuel,Y,1,2027-03-01

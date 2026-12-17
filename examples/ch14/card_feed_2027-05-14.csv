@@ -1,0 +1,7 @@
+card_ref,employee_id,date,category,charged,gratuity,currency,description
+C-60423,E-129,2027-05-12,meals,42.00,7.00,USD,"Dinner, store visit"
+C-60424,E-111,2027-05-12,lodging,512.00,0.00,USD,"Hotel, Seattle, two nights"
+C-60425,E-121,2027-05-12,meals,61.20,0.00,CAD,"Dinner, Toronto"
+C-60426,E-118,2027-05-13,airfare,338.40,0.00,USD,"Flight, Minneapolis"
+C-60427,E-119,2027-05-13,meals,26.90,4.90,USD,"Lunch, client site"
+C-60428,E-113,2027-05-12,lodging,455.00,0.00,EUR,"Hotel, Paris, supplier visit"

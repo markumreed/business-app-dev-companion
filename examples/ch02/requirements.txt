@@ -1,0 +1,4 @@
+# Packages the Kestrel Ridge expense project needs (fictional case).
+# Install into the project's virtual environment with:
+#   python -m pip install -r requirements.txt
+pytest>=8

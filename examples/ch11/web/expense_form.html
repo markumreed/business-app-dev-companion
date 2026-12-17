@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- The page in front of web_form.handle_submission in v1.0 (fictional case):
+     Theo Brandt's page for field staff, early April 2027. Chapter 15 studies it. -->
+<html>
+<head>
+<title>Expense Entry</title>
+<style>
+body { font-family: Arial, sans-serif; width: 900px; margin: 20px auto; }
+.row { margin: 8px 0; }
+.row span { display: inline-block; width: 120px; }
+input, select { font-size: 12px; }
+</style>
+</head>
+<body>
+<h2>Expense Entry</h2>
+<form method="post" action="/submit">
+<div class="row"><span>Employee</span><input name="employee"></div>
+<div class="row"><span>Date</span><input name="date" placeholder="YYYY-MM-DD"></div>
+<div class="row"><span>Category</span><select name="category">
+<option>meals</option><option>client_entertainment</option><option>lodging</option>
+<option>airfare</option><option>ground_transport</option><option>supplies</option>
+</select></div>
+<div class="row"><span>Amount</span><input name="amount"></div>
+<div class="row"><span>Tax</span><input name="tax"></div>
+<div class="row"><span>Tip</span><input name="tip"></div>
+<div class="row"><span>Currency</span><input name="currency" value="USD"></div>
+<div class="row"><span>Description</span><input name="description"></div>
+<div class="row"><input type="checkbox" name="receipt"> Receipt attached</div>
+<div class="row"><input type="submit" value="Submit"></div>
+</form>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Defect: X-1201's explanation came from the template, not the model
+Reported by Theo Brandt, Jun 14
+
+Jun Park (E-114) submitted a hotel on Friday. Aisha Rahman got the template
+explanation instead of a generated one, and it sat in Rahman's queue all weekend.
+
+Record sent to the model:
+  employee: Jun Park
+  description: Hotel, Boise, three nights. Corporate card declined, paid with my
+    personal Visa ending 0219
+  total_usd: 612.00
+  approver: Aisha Rahman
+Jun asked about the reimbursement from jun.park@kestrelridge.example.

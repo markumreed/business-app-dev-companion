@@ -1,0 +1,37 @@
+# Kestrel Ridge expense application (fictional): the form for proposing a change to a
+# business rule. Each field asks one of the impact analysis questions.
+name: Change request
+description: Propose a change to a rule the expense application applies.
+title: "CR: "
+labels: [change-request]
+body:
+  - type: input
+    id: requested-by
+    attributes:
+      label: Requested by
+      description: The person who owns the rule (for EP-7, the Controller).
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: unchanged
+    attributes:
+      label: What must not change
+    validations:
+      required: true
+  - type: input
+    id: effective
+    attributes:
+      label: Effective date, and the date on a line it is measured against
+      placeholder: "2027-07-01, by expense date"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why

@@ -1,0 +1,38 @@
+erDiagram
+  EMPLOYEES |o--o{ EMPLOYEES : "manages"
+  EMPLOYEES ||--o{ EXPENSES : "submits"
+  EXPENSES ||--o| APPROVAL_REQUESTS : "may need"
+  EMPLOYEES ||--o{ APPROVAL_REQUESTS : "decides"
+  APPROVAL_REQUESTS ||--o{ AUDIT_LOG : "is recorded in"
+  EMPLOYEES ||--o{ AUDIT_LOG : "acts in"
+  EMPLOYEES {
+    text employee_id PK
+    text name
+    text role
+    text manager_id FK
+    text region
+  }
+  EXPENSES {
+    text expense_id PK
+    text employee_id FK
+    text expense_date
+    text category
+    integer amount_cents
+    integer tax_cents
+    integer tip_cents
+    text currency
+  }
+  APPROVAL_REQUESTS {
+    text request_id PK
+    text expense_id FK "unique"
+    text approver_id FK
+    text policy_version
+    text status
+  }
+  AUDIT_LOG {
+    integer entry_id PK
+    text recorded_at
+    text actor_id FK
+    text action
+    text request_id FK
+  }

@@ -4,6 +4,9 @@ These are the student materials for *Business Application Development in the Age
 Kestrel Ridge Outfitters, its people, and all of its data are fictional; the records are
 synthetic. So are the organizations in the capstone briefs.
 
+The book is free to read and download, as a PDF or an EPUB, from its own repository:
+[business-app-dev](https://github.com/markumreed/business-app-dev).
+
 | Folder | What it holds |
 | :--- | :--- |
 | `examples/` | Every example program in the book, by chapter and appendix |
